@@ -1,0 +1,275 @@
+.about {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 60px;
+}
+
+.about__info {
+  width: 793px;
+  flex-shrink: 0;
+}
+
+.about__image {
+  width: 387px;
+  height: 500px;
+  flex-shrink: 0;
+}
+
+.about__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 1023px) {
+  .about {
+    padding: 40px;
+    gap: 20px;
+  }
+
+  .about__info {
+    width: 452px;
+  }
+
+  .about__image {
+    width: 216px;
+    height: 280px;
+  }
+
+  .skills__icons img {
+    height: 50px;
+    width: 50px;
+    object-fit: contain;
+  }
+  .skills__icons {
+    gap: 78px;
+  }
+
+  .projects__grid {
+    grid-template-columns: 688px;
+    margin: 0;
+    justify-content: start;
+  }
+  .projects__grid > :nth-child(1) {
+    grid-row: 1;
+  }
+
+  .projects__grid > :nth-child(2) {
+    grid-row: 3;
+  }
+
+  .projects__grid > :nth-child(3) {
+    grid-row: 2;
+  }
+
+  .projects__grid > :nth-child(4) {
+    grid-row: 4;
+  }
+
+  .footer {
+    width: 688px;
+    margin-left: 40px;
+  }
+
+  .projects__grid > :nth-child(1),
+  .projects__grid > :nth-child(2) {
+    height: 330px;
+    width: 688px;
+  }
+
+  .projects__grid > :nth-child(3) {
+    height: 340px;
+    width: 688px;
+  }
+
+  .projects__grid > :nth-child(4) {
+    height: 190px;
+    width: 688px;
+  }
+
+  .skills {
+    padding-left: 40px;
+  }
+
+  .projects {
+    padding-left: 40px;
+  }
+
+  .glow--top {
+    top: 40px;
+    left: 428px;
+  }
+
+  .glow--bottom {
+    top: 2197px;
+    left: 234px;
+  }
+  .about h1 {
+    font-size: 58px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .about {
+    flex-direction: column;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .about__info {
+    width: 280px;
+  }
+
+  .about__image {
+    width: 280px;
+    height: 280px;
+    order: -1;
+  }
+
+  .about h1 {
+    font-size: 36px;
+    line-height: 1.1;
+    margin-top: 0;
+    margin-bottom: 9px;
+  }
+
+  .about h2 {
+    font-size: 16px;
+    line-height: normal;
+    margin-top: 7px;
+    margin-bottom: 21px;
+  }
+
+  .about p {
+    font-size: 16px;
+    line-height: normal;
+  }
+
+  .about__links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 29px;
+  }
+
+  .skills h2 {
+    font-size: 28px;
+    line-height: normal;
+  }
+
+  .skills {
+    padding-left: 20px;
+    margin-top: 24px;
+  }
+
+  .skills__icons {
+    display: grid;
+    grid-template-columns: repeat(4, 30px);
+    column-gap: 53px;
+    row-gap: 30px;
+    margin-top: 30px;
+  }
+
+  .skills__icons img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .skills__icons img:nth-child(-n + 2) {
+    height: 34.2px;
+  }
+
+  .projects {
+    margin-top: 56px;
+    padding-left: 20px;
+  }
+
+  .projects h2 {
+    font-size: 28px;
+    line-height: normal;
+  }
+
+  .projects__grid {
+    grid-template-columns: 280px;
+    width: 280px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .project-card__image {
+    width: 280px;
+    height: 160px;
+  }
+
+  .projects__grid > :nth-child(1),
+  .projects__grid > :nth-child(2) {
+    width: 280px;
+    height: 160px;
+  }
+
+  .project-card__description {
+    width: 280px;
+    height: 454px;
+  }
+
+  .projects__grid > :nth-child(3),
+  .projects__grid > :nth-child(4) {
+    width: 280px;
+  }
+  .project-card__description p {
+    width: 100%;
+    margin-bottom: 4px;
+    font-size: 16px;
+  }
+
+  .project-card__description h3 {
+    font-size: 20px;
+  }
+
+  .projects__grid > :nth-child(3),
+  .projects__grid > :nth-child(4) {
+    height: 454px;
+  }
+
+  .projects__grid > :nth-child(4) {
+    height: 141px;
+  }
+
+  .footer {
+    width: 280px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .footer h2 {
+    font-size: 28px;
+    line-height: 30px;
+  }
+
+  .footer > a {
+    margin-top: 20px;
+    margin-bottom: 30px;
+  }
+
+  .footer__social-links {
+    gap: 40px;
+  }
+
+  .glow--top {
+    top: 10px;
+    left: 10px;
+    filter: blur(100px);
+  }
+
+  .glow--bottom {
+    top: 2296px;
+    left: 10px;
+    filter: blur(100px);
+  }
+
+  .main {
+    position: relative;
+    z-index: 1;
+  }
+}
